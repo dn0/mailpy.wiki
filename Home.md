@@ -1,3 +1,3 @@
 Welcome to the mailpy wiki!
 
-[[mailpy]]
+* [[Postfix Integration]]
